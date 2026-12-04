@@ -1,19 +1,24 @@
-# Windows Service Abuse Detection Lab
+<div align="center">
+  <img src="https://img.shields.io/badge/platform-Windows%20%2B%20Sysmon-0078D4?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows and Sysmon"/>
+  <img src="https://img.shields.io/badge/detections-Sigma%20%2B%20KQL-6A4C93?style=for-the-badge" alt="Sigma and KQL"/>
+  <img src="https://img.shields.io/badge/ATT%26CK-T1218%20%C2%B7%20T1127.001-critical?style=for-the-badge&amp;logo=mitre&amp;logoColor=white" alt="MITRE ATT&amp;CK"/>
+  <br/>
+  <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/simulation-print--only-blue?style=for-the-badge" alt="Print-only simulation"/>
+  <a href="https://github.com/EclipseManic/FTP-Service-Abuse-Detection-Lab/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/EclipseManic/FTP-Service-Abuse-Detection-Lab/validate.yml?style=for-the-badge&amp;label=validate" alt="Validate workflow"/></a>
+</div>
 
-**A defensive lab for MSBuild inline-C# proxy execution hidden behind a Windows service.**
+<br/>
 
-[![Validate](https://github.com/EclipseManic/FTP-Service-Abuse-Detection-Lab/actions/workflows/validate.yml/badge.svg)](https://github.com/EclipseManic/FTP-Service-Abuse-Detection-Lab/actions/workflows/validate.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+<div align="center">
+  <h1>🪟 Windows Service Abuse Detection Lab</h1>
+  <p><strong>MSBuild inline-C# proxy execution, hidden behind a Windows service.</strong><br/>
+  A defensive lab for the telemetry the chain leaves, the events that separate it from normal builds, and detections you can adapt.</p>
+</div>
 
-This repository walks through one attack chain end to end — a Windows service
-that launches signed `msbuild.exe`, which compiles and runs inline C# — and
-focuses on what a SOC actually needs: the telemetry the chain leaves, the
-events that separate it from normal build activity, and detection rules you can
-adapt.
+> **Simulation only.** This repository contains no payload, no credential harvester, and no execution path. The walkthrough prints what would happen; it does not create files, services, processes, or connections.
 
-> **Simulation only.** This repository contains no payload, no credential
-> harvester, and no execution path. The walkthrough prints what would happen; it
-> does not create files, services, processes, or connections.
+---
 
 ## See it run
 
